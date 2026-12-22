@@ -1,0 +1,17 @@
+# Wesley de Sousa Lima
+
+Busco estágio em **Produtos Digitais com foco em identidade e acesso (IAM/CIAM)**. Meu projeto principal investiga por que um cliente aprovado continua sem acesso e o que mudar sem enfraquecer a segurança.
+
+| Se o seu interesse é… | Comece por |
+|---|---|
+| **Produto** | [O protótipo no navegador](https://wesleysecurityiam.github.io/iam-identity-lifecycle/) e [o caso completo](https://github.com/WesleySecurityIAM/iam-identity-lifecycle/blob/main/00-CIAM-001/README.md) |
+| **Engenharia de IAM** | [As regras de acesso, com 12 cenários em Python](https://github.com/WesleySecurityIAM/iam-identity-lifecycle/blob/main/00-CIAM-001/recuperacao-pj/README.md) |
+| **IAM corporativo** | [Casos com Active Directory e Microsoft Entra ID](https://github.com/WesleySecurityIAM/iam-identity-lifecycle#iam-corporativo) |
+
+**Experiência:** 1 ano e 10 meses de estágio na IBM, em desenvolvimento mainframe com COBOL, JCL, Db2 e VSAM.
+
+**Formação:** Análise e Desenvolvimento de Sistemas, concluído no Senac em 2025. Começo Tecnologia em Segurança da Informação, também no Senac, em fevereiro de 2027.
+
+**Certificação:** AWS Certified Cloud Practitioner.
+
+**Contato:** [LinkedIn](https://www.linkedin.com/in/wesley-de-sousa-lima-895a59270)
