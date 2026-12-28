@@ -2,7 +2,7 @@
 
 Busco estágio em **Produtos Digitais com foco em identidade e acesso (IAM/CIAM)**. O tema que mais quero aprofundar é **autorização**, ou seja, quem pode fazer o quê, em nome de qual empresa e em quais condições.
 
-Meu projeto principal investiga por que um cliente aprovado continua sem acesso e o que mudar sem enfraquecer a segurança.
+[Meu projeto principal](https://github.com/WesleySecurityIAM/iam-identity-lifecycle) investiga por que um cliente aprovado continua sem acesso e o que mudar sem enfraquecer a segurança.
 
 | Se o seu interesse é… | Comece por |
 |---|---|
