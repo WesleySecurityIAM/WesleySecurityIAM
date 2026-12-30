@@ -7,7 +7,7 @@ Busco estágio em **Produtos Digitais com foco em identidade e acesso (IAM/CIAM)
 | Se o seu interesse é… | Comece por |
 |---|---|
 | **Produto** | [O protótipo no navegador](https://wesleysecurityiam.github.io/iam-identity-lifecycle/) e [o caso completo](https://github.com/WesleySecurityIAM/iam-identity-lifecycle/blob/main/00-CIAM-001/README.md) |
-| **Engenharia de IAM** | [As regras de autorização, com 12 cenários em Python](https://github.com/WesleySecurityIAM/iam-identity-lifecycle/blob/main/00-CIAM-001/recuperacao-pj/README.md) |
+| **Engenharia de IAM** | [As regras de autorização, com 12 cenários em Python](https://github.com/WesleySecurityIAM/iam-identity-lifecycle/blob/main/00-CIAM-001/04-engenharia-iam-ciam/testes-de-acesso/README.md) |
 | **IAM corporativo** | [Casos com Active Directory e Microsoft Entra ID](https://github.com/WesleySecurityIAM/iam-identity-lifecycle/blob/main/iam-corporativo/README.md) |
 
 **Experiência:** 1 ano e 10 meses de estágio na IBM, em desenvolvimento mainframe com COBOL, JCL, SQL, Db2 e VSAM.
